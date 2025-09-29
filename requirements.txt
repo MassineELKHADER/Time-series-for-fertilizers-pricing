@@ -1,0 +1,12 @@
+numpy
+pandas
+statsmodels
+pmdarima
+scikit-learn
+xgboost
+
+matplotlib
+seaborn
+
+jupyter
+notebook
