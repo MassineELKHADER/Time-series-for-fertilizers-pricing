@@ -1,0 +1,40 @@
+# --------------------
+# Confidential / large files
+# --------------------
+essai.ipynb
+final_merged_df_m.xlsx
+new_merged_df_wscgd.xlsx
+test_freq.ipynb
+monthly_basis.ipynb
+
+# --------------------
+# Confidential folders
+# --------------------
+Data/
+Report/
+Presentations/
+Plots/
+Docs/
+
+# --------------------
+# Python cache
+# --------------------
+__pycache__/
+*.pyc
+
+# --------------------
+# Jupyter
+# --------------------
+.ipynb_checkpoints/
+
+# --------------------
+# OS files
+# --------------------
+.DS_Store
+Thumbs.db
+
+# --------------------
+# Virtual environments
+# --------------------
+venv/
+.env/

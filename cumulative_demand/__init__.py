@@ -1,0 +1,8 @@
+# __init__.py
+
+from .data_processing import load_shipment_data
+from .demand_calculation import calculate_cumulative_demand
+from .demand_statistics import annually_average_cumulative_demand
+from .deviation_analysis import compute_deviation_from_mean
+from .plots import plot_cumulative_demand_per_year, plot_cumulative_demand_statistics, plot_deviation_from_mean
+from .pipeline import full_cumulative_demand_pipeline
